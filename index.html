@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Tasks</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="aerixxstyle.css">
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>Rencana Harian</h1>
+<p>Kayak di kerjain aja lu >.<</p>
+</div>
+<div class="main-layout">
+<div class="left-column">
+<div class="input-card">
+<h2>Kerjaan Baru</h2>
+<input type="text" class="task-input" placeholder="Mau List Apa Le?" id="taskInput">
+<div class="priority-selector">
+<button class="priority-btn active" data-priority="medium">Ga terlalu Penting</button>
+<button class="priority-btn" data-priority="high">Penting Banget</button>
+<button class="priority-btn" data-priority="low">Ga penting</button>
+</div>
+<button class="add-btn" id="addTask">
+<i class="fas fa-plus"></i>
+Tambah Rencana
+</button>
+</div>
+<div class="stats-card">
+<h3>Progress</h3>
+<div class="stats-grid">
+<div class="stat-item">
+<div class="stat-number" id="totalTasks">0</div>
+<div class="stat-label">Total</div>
+</div>
+<div class="stat-item">
+<div class="stat-number" id="completedTasks">0</div>
+<div class="stat-label">Done</div>
+</div>
+</div>
+<div class="progress-bar">
+<div class="progress-fill" id="progressFill"></div>
+</div>
+<div class="progress-text">
+<span>Completion</span>
+<span id="progressPercent">0%</span>
+</div>
+</div>
+</div>
+<div class="right-column">
+<div class="tasks-card">
+<div class="tasks-header">
+<h2>Tasks</h2>
+<div class="filter-buttons">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="active">Active</button>
+<button class="filter-btn" data-filter="completed">Completed</button>
+</div>
+</div>
+<div class="task-list" id="taskList">
+<div class="empty-state" id="emptyState">
+<div class="empty-icon">
+<i class="fas fa-tasks"></i>
+</div>
+<h3>No tasks yet</h3>
+<p>Add your first task using the form on the left</p>
+</div>
+</div>
+<div class="tasks-footer">
+<div class="remaining" id="remainingTasks">0 tasks left</div>
+<button class="clear-btn" id="clearCompleted">Clear completed</button>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>Simple To Do List, Clean Ui</p>
+</div>
+</div>
+<script src="script.js">
+</script>
+</body>
+</html>
